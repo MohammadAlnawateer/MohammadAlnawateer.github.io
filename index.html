@@ -242,6 +242,19 @@
       <h2 class="section-title">Projects</h2>
       <div class="grid projects">
 
+        <style>
+          /* Project groups: Websites first, then IT Support. Cards keep their DOM order; these order rules group them visually. Update nth-of-type when adding cards. */
+          #projects .projects .group-title{grid-column:1/-1;margin:10px 0 2px;font-size:20px}
+          #projects .projects .group-title.it{margin-top:22px}
+          #projects .projects article:nth-of-type(3){order:1}
+          #projects .projects article:nth-of-type(4){order:2}
+          #projects .projects article:nth-of-type(5){order:3}
+          #projects .projects article:nth-of-type(1){order:5}
+          #projects .projects article:nth-of-type(2){order:6}
+        </style>
+        <h2 class="section-title group-title" style="order:0">Websites / Web Development Projects</h2>
+        <h2 class="section-title group-title it" style="order:4">IT Support Projects</h2>
+
 
 
 
@@ -434,7 +447,7 @@
             
           </div>
           <p style="margin-top:10px"><a href="https://github.com/MohammadAlnawateer/WaiterWebsite" target="_blank" rel="noopener">View code</a></p>
-          <p style="margin-top:10px"><a href="https://mdakhan.online/" target="_blank">visit website</a></p>
+          
         </article>
 
 
@@ -458,6 +471,26 @@
             <span class="tag">Hero Video</span>
           </div>
           <p style="margin-top:10px"><a href="https://spacebysujood.com" target="_blank" rel="noopener">Visit website</a></p>
+        </article>
+
+
+        <article class="card project">
+          <div aria-hidden="true" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:16/10;border-radius:12px;text-align:center;color:#f8fafc;border:1px dashed rgba(45,212,191,.45);background:radial-gradient(circle at 50% 38%,rgba(45,212,191,.28),transparent 55%),linear-gradient(135deg,#04121a,#072a33 58%,#0b1e3a);">
+            <span style="font-size:2rem;line-height:1;color:#5eead4;">◎</span>
+            <span style="font-weight:700;letter-spacing:.18em;">DEEPZONE</span>
+            <span style="font-size:.85rem;color:#cbd5e1;">Website in development</span>
+            <span style="font-size:.7rem;font-weight:700;letter-spacing:.14em;color:#fbbf24;">● DRAFT — NOT LIVE YET</span>
+          </div>
+          <h3>DeepZone — Website (Draft)</h3>
+          <p class="lead">
+            A new website project currently in draft. Design and content are still being developed, and it is not live on a public domain yet — a live link will be added here at launch.
+          </p>
+          <div>
+            <span class="tag">Draft</span>
+            <span class="tag">In Development</span>
+            <span class="tag">Web Design</span>
+          </div>
+          <p style="margin-top:10px;color:#9ca3af">Coming soon — no live site yet</p>
         </article>
      
       </div>
